@@ -3,7 +3,7 @@ import { getStudentApi } from '@/api/studentsApi';
 import type StudentInterface from '@/types/StudentInterface';
 
 interface StudentsHookInterface {
-  Students: StudentInterface[];
+  students: StudentInterface[];
 }
 
 const useStudents = (): StudentsHookInterface => {
