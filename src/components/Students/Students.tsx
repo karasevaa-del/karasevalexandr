@@ -11,7 +11,11 @@ const Students = (): React.ReactElement => {
     <div className={styles.Students}>
       {students.map((student: StudentInterface) => (
         <h2 key={student.id}>
-          {student.name}
+          {student.id}
+          {student.first_name}
+          {student.last_name}
+          {student.middle_name}
+          {student.groupid}
         </h2>
       ))}
     </div>

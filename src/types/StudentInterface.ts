@@ -1,8 +1,9 @@
 interface StudentInterface {
   id: number;
-  name: string;
-  description: string;
-  contacts: string;
+  first_name: string;
+  last_name: string;
+  middle_name: string;
+  groupid: string;
 };
 
 export default StudentInterface;
